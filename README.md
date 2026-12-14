@@ -1,67 +1,70 @@
-# Task 4 - Transformers: Pipelines, Fine-tuning and Serving
+# Week 3 - Deep Learning and NLP Weekly Assessment
 
 ## Description
-This project uses DistilBERT for customer support ticket classification.
+This repository contains four tasks covering Neural Networks, PyTorch, NLP, and Transformers.
 
 ## Tasks Completed
-- DistilBERT tokenizer output
-- Sentiment Analysis pipeline
-- Named Entity Recognition (NER) pipeline
-- Fine-tuning DistilBERT using Trainer API
-- Model evaluation using Accuracy and Macro F1
-- TF-IDF and DistilBERT comparison
-- FastAPI prediction endpoint (`POST /predict`)
-- BERT vs GPT comparison
+
+### Task 1 - Neural Network Fundamentals
+- Implemented neural network using NumPy.
+- Activation functions: ReLU, Sigmoid and Softmax.
+- Implemented loss functions and backpropagation.
+- Compared manual gradients with PyTorch Autograd.
+- Visualized loss curves.
+
+### Task 2 - PyTorch Training Pipeline
+- Created a custom Dataset and DataLoader.
+- Built an MLP model using PyTorch.
+- Implemented model training and validation.
+- Used early stopping.
+- Saved and loaded model weights.
+- Compared results with Logistic Regression.
+
+### Task 3 - Classical NLP Baseline and Embeddings
+- Created a customer support ticket dataset.
+- Performed text preprocessing.
+- Implemented TF-IDF with Logistic Regression.
+- Evaluated Accuracy, Macro F1 and Confusion Matrix.
+- Trained Word2Vec embeddings using PyTorch.
+- Compared TF-IDF and Word2Vec sentence embeddings.
+
+### Task 4 - Transformers: Pipelines, Fine-tuning and Serving
+- Explored DistilBERT tokenization.
+- Implemented Sentiment Analysis and NER pipelines.
+- Fine-tuned DistilBERT using Trainer API.
+- Compared TF-IDF and DistilBERT.
+- Created a FastAPI prediction endpoint.
+- Studied BERT and GPT architectures.
 
 ## Technologies Used
 - Python
+- NumPy
+- Pandas
+- Scikit-learn
 - PyTorch
 - Hugging Face Transformers
-- Scikit-learn
-- Pandas
+- NLP
 - FastAPI
 
 ## How to Run
-
-Install dependencies:
-
-```bash
-pip install -r requirements.txt
-```
-
-Run the tokenizer and pipelines:
+Navigate to the required task folder and run the Python files:
 
 ```bash
+py task1.py
+py task2.py
+py task3.py
 py task4.py
 ```
 
-Train the model:
-
-```bash
-py train_model.py
-```
-
-Run the comparison:
-
-```bash
-py comparison.py
-```
-
-Start the API:
+Run the Task 4 API:
 
 ```bash
 py -m uvicorn api:app --reload
 ```
 
-Open API documentation:
+API documentation:
 
 http://127.0.0.1:8000/docs
 
-## Output Files
-- `saved_model/` - Fine-tuned DistilBERT model
-- `comparison_table.csv` - Model comparison results
-- `api_response.png` - API response screenshot
-- `tickets.csv` - Customer support dataset
-
-## Result
-Successfully implemented transformer pipelines, DistilBERT fine-tuning, model comparison, and FastAPI serving.
+## Conclusion
+Successfully completed all four tasks covering Deep Learning, PyTorch, NLP, Transformers, model evaluation and API deployment.
