@@ -62,9 +62,5 @@ Run the Task 4 API:
 py -m uvicorn api:app --reload
 ```
 
-API documentation:
-
-http://127.0.0.1:8000/docs
-
 ## Conclusion
 Successfully completed all four tasks covering Deep Learning, PyTorch, NLP, Transformers, model evaluation and API deployment.
